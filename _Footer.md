@@ -1,0 +1,1 @@
+# https://github.com/memo3207/Kocaayak.wiki.git## ``
